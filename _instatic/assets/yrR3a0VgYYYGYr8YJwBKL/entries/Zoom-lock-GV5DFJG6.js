@@ -1,1 +1,0 @@
-function o(e){(e.ctrlKey||e.metaKey)&&e.preventDefault()}function i(e){(e.ctrlKey||e.metaKey)&&(e.key==="+"||e.key==="-"||e.key==="="||e.key==="0")&&e.preventDefault()}function r(){window.addEventListener("wheel",o,{passive:!1}),window.addEventListener("keydown",i)}r();
