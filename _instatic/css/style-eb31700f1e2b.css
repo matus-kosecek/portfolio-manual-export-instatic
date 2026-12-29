@@ -924,9 +924,21 @@
   }
 }
 
+.div-project-text {
+  display: flex;
+  gap: 16px;
+}
+
 @media (max-width: 768px) {
   .div-project-text {
   max-width: none;
+  }
+}
+
+@media (max-width: 375px) {
+  .div-project-text {
+  display: flex;
+  flex-direction: column;
   }
 }
 
@@ -954,17 +966,6 @@
 
 .Dynapuff {
   font-family: var(--font-dynapuff);
-}
-
-.editorial-new {
-  font-family: "EditorialPP", sans-serif;
-}
-
-@media (max-width: 375px) {
-  .editorial-new {
-  line-height: 115%;
-  margin-bottom: -0.3em;
-  }
 }
 
 .link {
@@ -1317,10 +1318,6 @@
   color: var(--orange);
 }
 
-.suisse-intl {
-  font-family: var(--font-suisse-intl);
-}
-
 .my-view-heading {
   line-height: 100%;
 }
@@ -1331,7 +1328,7 @@
 
 @media (max-width: 768px) {
   .project-details {
-  max-width: 55vw;
+  max-width: none;
   }
 }
 
