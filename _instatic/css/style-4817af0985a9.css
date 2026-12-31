@@ -1636,6 +1636,12 @@
   }
 }
 
+@media (max-width: 375px) {
+  .image-16-9 {
+  aspect-ratio: auto;
+  }
+}
+
 .object-position-top {
   object-position: center top;
 }
