@@ -1624,3 +1624,18 @@
   flex-direction: column;
   }
 }
+
+.image-16-9 {
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .image-16-9 {
+  aspect-ratio: auto;
+  }
+}
+
+.object-position-top {
+  object-position: center top;
+}
