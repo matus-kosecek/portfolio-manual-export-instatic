@@ -978,11 +978,13 @@
 
 .link {
   align-self: flex-start;
+  white-space: pre-wrap;
 }
 
 @media (max-width: 375px) {
   .link {
   align-self: flex-start;
+  white-space: nowrap;
   }
 }
 
@@ -1558,24 +1560,23 @@
 
 .footer-name {
   font-style: normal;
-  font-size: 21vw;
+  font-size: 26vw;
   letter-spacing: -0.03em;
   line-height: 82%;
-  margin-bottom: -0.25em;
-  font-family: var(--font-primary);
-  font-weight: 400;
   color: var(--black-5);
+  margin-left: -0.06em;
+  margin-bottom: -0.26em;
 }
 
 @media (max-width: 768px) {
   .footer-name {
-  font-size: 20vw;
+  font-size: 25vw;
   }
 }
 
 @media (max-width: 375px) {
   .footer-name {
-  font-size: 19vw;
+  font-size: 25vw;
   visibility: visible;
   }
 }
