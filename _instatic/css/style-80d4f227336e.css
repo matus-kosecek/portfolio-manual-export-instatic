@@ -235,6 +235,7 @@
 .gap-footer-menu {
   display: flex;
   gap: 40px;
+  max-width: 40vw;
 }
 
 @media (max-width: 375px) {
@@ -288,15 +289,21 @@
 }
 
 .section-footer {
-  padding-bottom: 16px;
   display: flex;
   flex-direction: column;
   gap: 40px;
+  padding-bottom: 0px;
 }
 
 @media (max-width: 768px) {
   .section-footer {
-  padding-bottom: 16px;
+  padding-bottom: 0px;
+  }
+}
+
+@media (max-width: 375px) {
+  .section-footer {
+  padding-bottom: 0px;
   }
 }
 
@@ -346,7 +353,8 @@
 
 .div-footer-menus {
   display: flex;
-  gap: 120px;
+  gap: none;
+  justify-content: space-between;
 }
 
 @media (max-width: 768px) {
@@ -357,7 +365,7 @@
 
 @media (max-width: 375px) {
   .div-footer-menus {
-  flex-direction: column;
+  flex-direction: row;
   gap: 40px;
   }
 }
@@ -1550,32 +1558,36 @@
 
 .footer-name {
   font-style: normal;
-  font-size: 10vw;
+  font-size: 21vw;
   letter-spacing: -0.03em;
   line-height: 82%;
+  margin-bottom: -0.25em;
+  font-family: var(--font-primary);
+  font-weight: 400;
+  color: var(--black-5);
 }
 
 @media (max-width: 768px) {
   .footer-name {
-  font-size: 7vw;
+  font-size: 20vw;
   }
 }
 
 @media (max-width: 375px) {
   .footer-name {
-  font-size: 2rem;
+  font-size: 19vw;
   visibility: visible;
   }
 }
 
-@media (max-width: 375px) {
-  .footer-name-div {
-  display: none;
-  }
+.footer-name-div {
+  overflow: hidden;
 }
 
 .footer-div {
-  max-width: 90vw;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
 }
 
 @media (max-width: 768px) {
@@ -1638,5 +1650,17 @@
 @media (max-width: 375px) {
   .img-container-16-9 {
   aspect-ratio: auto;
+  }
+}
+
+.footer-menu {
+  width: 40vw;
+  display: flex;
+  gap: 40px;
+}
+
+@media (max-width: 375px) {
+  .footer-menu {
+  margin-right: 40px;
   }
 }
